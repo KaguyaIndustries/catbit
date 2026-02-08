@@ -2,6 +2,17 @@
 
 @import "tailwindcss";
 
+@font-face {
+  font-family: 'PixelSans';
+  src: url('/fonts/fs-pixel-sans-unicode-regular.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@theme {
+  --font-pixel-sans: "PixelSans", sans-serif;
+}
+
 body {
     background: #ffa1c3;
 }
