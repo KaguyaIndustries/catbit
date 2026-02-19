@@ -1,0 +1,20 @@
+<button class="bg-teal-700" (click)="addToFenster('Test',50,50,100,100,2,'testing',false,false)">Add</button>
+
+
+@for (fensters of fenster; track fensters.name ; let idx = $index) {
+  <p Class="text-green-600">Item #{{ idx }}: {{ fensters }}</p>
+
+} @empty {
+  <p>lol nothin in there</p>
+}
+
+<!--   name: string,
+  width: number,
+  height: number,
+  xPos: number,
+  yPos: number,
+  content: string,
+  isMinimized: boolean,
+  isFullscreen: boolean -->
+
+
